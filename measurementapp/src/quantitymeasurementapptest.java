@@ -38,6 +38,6 @@ public class QuantityMeasurementAppTest {
     void testEquality_SameReference() {
         QuantityMeasurementApp.Feet f1 = new QuantityMeasurementApp.Feet(1.0);
 
-        assertTrue(f1.equals(f1), "Object should be equal to itself");
+        assertTrue(f1.equals(f1), "Object should be equal to itself");// PR test change
     }
 }
